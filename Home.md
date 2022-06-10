@@ -3,5 +3,5 @@
 Welcome to the EnScript wiki! This wiki will teach you everything you need to know about EnScript.
 
 ## Important wiki pages
-- [SYNTAX](#)
+- [SYNTAX](https://github.com/TriSn0w/EnScript/wiki/Syntax)
 - [EXAMPLES](#)
