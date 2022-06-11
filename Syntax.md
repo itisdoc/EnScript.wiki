@@ -9,7 +9,7 @@ Syntax refers to the rules that define the structure of a language. Syntax in co
 !! things here
 <~
 ```
-- `<` and `>` - JS equivalents to "[]". Used for arrays.
+- `<` and `>` - JS equivalents to "[]". Used for getting a specific item in a arrays.
 - `[` and `]` - JS equivalents of "()". used for calling functions, and making them.
 
 ### More of the wiki is coming soon!
